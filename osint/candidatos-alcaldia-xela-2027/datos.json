@@ -1,0 +1,637 @@
+{
+  "meta": {
+    "titulo": "Aspirantes a la alcaldía de Quetzaltenango — Elecciones Generales 2027",
+    "corte": "2026-12-05 (verificación de medios incluida)",
+    "eleccion": "2027-06-27",
+    "convocatoria_tse": "enero de 2027 (aún no hay candidatos inscritos)",
+    "alcance": "Solo información de interés público sobre su rol político: trayectoria, cargos, candidaturas, resultados, señalamientos documentados en medios. Se excluyen domicilio, DPI, familiares no públicos y redes personales.",
+    "estados": {
+      "proclamado": "Proclamado por un partido en asamblea municipal (aún no inscrito en TSE)",
+      "reportado": "Medios reportan que buscará la alcaldía; sin proclamación encontrada",
+      "mencionado": "Aparece en encuesta Dicunoc (mayo 2026); sin anuncio 2027 encontrado",
+      "recurrente": "Candidato en elecciones pasadas; sin dato para 2027"
+    },
+    "encuesta_referencia": {
+      "nombre": "Xela ¿Cómo Estamos? — 8.ª encuesta ciudadana",
+      "autor": "Dirección General de Investigaciones, CUNOC (Dicunoc); investigador Jorge Lemus",
+      "publicada": "2026-05-26",
+      "indecision": "~45 % (no sabe, ninguno, nulo, blanco)",
+      "nota": "La nota de prensa no publica tamaño de muestra, fechas de campo ni margen de error",
+      "fuente": "https://lavozdexela.com/noticias/tres-nombres-encabezan-intencion-de-voto-en-xela/"
+    },
+    "fuentes_oficiales": {
+      "nota": "El TSE publica la vigencia y los secretarios generales de los partidos, pero no la integración de órganos municipales ni candidaturas hasta la inscripción (desde la convocatoria de enero de 2027). La consulta de afiliación individual exige DPI y fecha de nacimiento, por lo que no se usa para terceros.",
+      "tse_listado_partidos_2026_11_30": {
+        "url": "https://www.tse.org.gt/images/descargas/LPP30112026.pdf",
+        "secretarios_generales": {
+          "Cabal": "Luis Fernando Aguirre Estrada (José Alejandro Conde Samayoa figura como secretario en funciones, 22/12/2025 - 30/11/2026)",
+          "UNE": "Lourdes Teresita de León Torres",
+          "TODOS": "Byron Bladimiro Rodríguez Palacios",
+          "Valor": "Elmer Josué Palencia Reyes",
+          "Vamos": "Luis Alberto Rodríguez Reyes",
+          "Raíces": "Samuel Andrés Pérez Álvarez",
+          "Viva": "Roberto Rodrigo Armando Castillo Barrientos",
+          "Nosotros (PPN)": "Rudy Guzmán",
+          "Creo": "Rafael Ernesto Díaz Aitkenhead"
+        },
+        "no_aparece": [
+          "Mi Familia"
+        ]
+      },
+      "otros_enlaces": {
+        "Listados de partidos políticos": "https://www.tse.org.gt/reg-ciudadanos/organizaciones-politicas2/listados-partidos-politicos",
+        "Listado de comités cívicos": "https://www.tse.org.gt/reg-ciudadanos/organizaciones-politicas2/listado-de-comites",
+        "Sanciones a organizaciones políticas 2026": "https://www.tse.org.gt/reg-ciudadanos/organizaciones-politicas2/sanciones/2026",
+        "Estadísticas de afiliados": "https://www.tse.org.gt/reg-ciudadanos/sistema-de-estadisticas/estadisticas-de-organizaciones-politicas",
+        "Unidad de fiscalización del financiamiento (UECFFPP)": "https://www.tse.org.gt/fiscalizacion-rendicion-de-cuentas/uecffpp",
+        "Informes financieros de campaña 2023": "https://www.tse.org.gt/fiscalizacion-rendicion-de-cuentas/informes-financieros-de-campana-electoral-2023"
+      }
+    }
+  },
+  "aspirantes": [
+    {
+      "id": "juan-fernando-lopez-fuentes",
+      "nombre": "Juan Fernando López Fuentes",
+      "alias": [
+        "JF",
+        "Juan López"
+      ],
+      "estado_2027": "proclamado",
+      "partido_2027": "Cabal (EP Investiga, 1-dic-2026; fecha exacta de proclamación por confirmar)",
+      "encuesta_dicunoc_2026": 15.8,
+      "perfil": "Empresario; alcalde de Quetzaltenango desde 2020; presidente del Club Xelajú MC",
+      "partidos_historial": [
+        "Líder (2010-2014)",
+        "UCN (2015-2018)",
+        "Humanista (2018-2025, partido cancelado por el TSE)",
+        "UNE (mar. 2025 - 2026, secretario departamental)",
+        "Cabal (2026)"
+      ],
+      "candidaturas": [
+        {
+          "anio": 2011,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "Líder",
+          "resultado": "No electo"
+        },
+        {
+          "anio": 2015,
+          "cargo": "Diputado distrital Quetzaltenango",
+          "partido": "UCN",
+          "resultado": "Electo; no asumió por ser contratista del Estado"
+        },
+        {
+          "anio": 2019,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "Humanista",
+          "resultado": "Electo (21.76 %)"
+        },
+        {
+          "anio": 2023,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "Humanista",
+          "resultado": "Reelecto (24.61 %)"
+        }
+      ],
+      "cargos_publicos": [
+        "Alcalde de Quetzaltenango 2020-2024 y 2024-2028"
+      ],
+      "hechos_relevantes": [
+        "En marzo de 2025 asumió la secretaría departamental de la UNE en Quetzaltenango; a finales de 2026 cambió a Cabal para buscar un tercer periodo",
+        "Salario reportado de Q110,196.88 mensuales, el más alto entre los 340 alcaldes (La Voz de Xela, ago. 2026)",
+        "Conflicto con los concejales opositores del comité cívico SBX durante su segundo periodo",
+        "Caso por posible ecocidio por la tala de más de 60 árboles en el parque Benito Juárez (29-oct-2023), denunciado por la Junta de Vecinos por el Desarrollo y Medio Ambiente de Quetzaltenango",
+        "2024-06-06: la Sala Quinta de Apelaciones le retiró el antejuicio por unanimidad",
+        "2024-06-19: la Cámara de Amparo y Antejuicio de la CSJ le otorgó amparo provisional y recuperó la inmunidad; estado final del caso no verificado",
+        "Guatemala Visible lo registra como contratista del Estado con negocios en Guatecompras (p. ej. «Farmacia J.F.»)",
+        "EP Investiga señala que cerró las sesiones del concejo a la prensa y, con órdenes judiciales, dejó fuera a los concejales de oposición",
+        "Remodelación del Estadio Mario Camposeco por Q148 millones (NOG 30784093), adjudicada a Edifika con una sola oferta, según EP Investiga"
+      ],
+      "fuentes": [
+        "https://www.ojoconmipisto.com/alcalde-de-quetzaltenango-lidera-organizacion-departamental-de-la-une/",
+        "https://laprensadeoccidente.com.gt/el-concejo-municipal-es-un-monologo-juan-fernando-lopez-habla-decide-y-ordena-sin-oposicion/",
+        "https://es.wikipedia.org/wiki/Juan_Fernando_L%C3%B3pez",
+        "https://lahora.gt/nacionales/jessicaperez/2023/06/26/juan-fernando-lopez-es-reelecto-para-la-alcaldia-de-xela/",
+        "https://lavozdexela.com/public/uploads/content/ediciones/pdf/1786496772LVDX-2455-08112026.pdf",
+        "https://prensacomunitaria.org/2024/09/concejales-opositores-el-blanco-de-persecucion-del-alcalde-de-quetzaltenango/",
+        "https://www.prensalibre.com/ciudades/sub_quetzaltenango/alcalde-de-quetzaltenango-pierde-su-inmunidad-por-posible-ecocidio/",
+        "https://www.prensalibre.com/guatemala/justicia/csj-ampara-al-alcalde-de-quetzaltenango-y-le-devuelve-la-inmunidad/",
+        "https://prensacomunitaria.org/2024/06/alcalde-de-quetzaltenango-sera-investigado-por-ecocidio-en-el-parque-benito-juarez/",
+        "https://laprensadeoccidente.com.gt/vecinos-a-la-expectativa-del-fallo-de-la-csj-por-el-antejuicio-de-juan-lopez/",
+        "https://guatemalavisible.net/alcalde/juan-fernando-lopez-fuentes/",
+        "https://epinvestiga.com/actualidad/un-homenaje-a-un-narco-senalados-de-corrupcion-y-reeleccion-los-candidatos-detras-del-binomio-de-cabal/",
+        "https://epinvestiga.com/actualidad/alcalde-de-quetzaltenango-es-incorporado-a-las-filas-de-la-une/"
+      ],
+      "verificacion": {
+        "guatecompras": "Registrado como proveedor (vía Guatemala Visible); montos sin verificar; revisar NOG 30784093 (estadio)",
+        "procesos": "Antejuicio por ecocidio; amparo provisional CSJ jun-2024; resolución definitiva pendiente de verificar",
+        "contraloria": "Sin verificar"
+      }
+    },
+    {
+      "id": "erick-rolando-tijerino-ovando",
+      "nombre": "Erick Rolando Tijerino Ovando",
+      "alias": [
+        "Erick Tijerino"
+      ],
+      "estado_2027": "proclamado",
+      "partido_2027": "TODOS (proclamado el 2026-11-20)",
+      "encuesta_dicunoc_2026": 15.8,
+      "perfil": "Ingeniero; empresario de la construcción",
+      "partidos_historial": [
+        "Viva (exsecretario municipal)",
+        "Comité Cívico Por Xela (2023)",
+        "TODOS (2026)"
+      ],
+      "candidaturas": [
+        {
+          "anio": 2023,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "Comité Cívico Por Xela",
+          "resultado": "No electo"
+        }
+      ],
+      "cargos_publicos": [],
+      "hechos_relevantes": [],
+      "fuentes": [
+        "https://todos.gt/en-asamblea-municipal-el-partido-todos-proclamo-al-ingeniero-erick-tijerino-como-candidato-a-alcalde-de-xela/",
+        "https://www.ojoconmipisto.com/quetzaltenango-tiene-hasta-el-momento-17-candidatos-a-alcalde/",
+        "https://prensacomunitaria.org/2023/02/los-candidatos-que-regresan-a-la-contienda-por-el-control-de-la-alcaldia-de-quetzaltenango/"
+      ],
+      "verificacion": {
+        "guatecompras": "Sin verificar (requiere NIT propio o de su constructora)",
+        "procesos": "No se encontraron señalamientos en medios",
+        "contraloria": "Sin verificar"
+      }
+    },
+    {
+      "id": "percy-ivan-aguilar-argueta",
+      "nombre": "Percy Iván Aguilar Argueta",
+      "alias": [
+        "Percy Aguilar"
+      ],
+      "estado_2027": "mencionado",
+      "partido_2027": null,
+      "encuesta_dicunoc_2026": 14.1,
+      "perfil": "Contador público y auditor; doctor en Derecho Mercantil y Tributario (USAC, 2020); docente universitario; exdirector del Departamento de Estudios de Postgrado del CUNOC",
+      "partidos_historial": [
+        "Comité Cívico Xel Jú (2007)",
+        "MLP (2023)"
+      ],
+      "candidaturas": [
+        {
+          "anio": 2007,
+          "cargo": "Síndico, Municipalidad de Quetzaltenango",
+          "partido": "Comité Cívico Xel Jú",
+          "resultado": "Sin dato"
+        },
+        {
+          "anio": 2023,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "MLP",
+          "resultado": "No electo"
+        }
+      ],
+      "cargos_publicos": [
+        "Director de Postgrados, CUNOC-USAC"
+      ],
+      "hechos_relevantes": [
+        "Figuró entre los 58 aspirantes a Contralor General de Cuentas 2026-2030",
+        "No figura entre los 8 aspirantes a Contralor señalados por organizaciones sociales (sep. 2026)"
+      ],
+      "fuentes": [
+        "https://guatemalavisible.net/alcalde/percy-ivan-aguilar-argueta/",
+        "https://centra.news/politicagt/58-profesionales-buscan-llegar-a-la-contraloria-general-de-cuentas-para-el-periodo-2026-2030/",
+        "https://laprensadeoccidente.com.gt/26-aspiran-a-la-alcaldia-de-xela/",
+        "https://www.prensalibre.com/wp-content/uploads/2026/09/sintesis_senalamientos.pdf"
+      ],
+      "verificacion": {
+        "guatecompras": "Sin verificar",
+        "procesos": "No se encontraron señalamientos en medios",
+        "contraloria": "Sin verificar; como exdirector de Postgrados CUNOC debió presentar declaración de probidad"
+      }
+    },
+    {
+      "id": "julio-antonio-de-la-roca",
+      "nombre": "Julio Antonio de la Roca Cacacho",
+      "alias": [
+        "Julio de la Roca"
+      ],
+      "estado_2027": "mencionado",
+      "partido_2027": null,
+      "encuesta_dicunoc_2026": 9.0,
+      "perfil": "Integrante del Grupo Gestor Quetzaltenango (desarrollo económico local)",
+      "partidos_historial": [
+        "Creo (2011)",
+        "UNE (2015)"
+      ],
+      "candidaturas": [
+        {
+          "anio": 2011,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "Creo",
+          "resultado": "No electo"
+        },
+        {
+          "anio": 2015,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "UNE",
+          "resultado": "Segundo lugar (10,156 votos)"
+        }
+      ],
+      "cargos_publicos": [],
+      "hechos_relevantes": [],
+      "fuentes": [
+        "https://www.prensalibre.com/ciudades/quetzaltenango/inicia-conteo-de-sufragios-en-centros-de-votacion-de-la-provincia/",
+        "http://cesarperezmendez.blogspot.com/2011/06/julio-de-la-roca-para-ser-alcalde-hay.html",
+        "https://gruposgestores.org.gt/grupo-gestor-quetzaltenango/"
+      ],
+      "verificacion": {
+        "guatecompras": "Sin verificar",
+        "procesos": "No se encontraron señalamientos en medios",
+        "contraloria": "Sin verificar"
+      }
+    },
+    {
+      "id": "aldo-fernando-herrera-scheel",
+      "nombre": "Aldo Fernando Herrera Scheel",
+      "alias": [
+        "Aldo Herrera"
+      ],
+      "estado_2027": "mencionado",
+      "partido_2027": null,
+      "encuesta_dicunoc_2026": 7.9,
+      "perfil": "Abogado; fundador y exdirector de la asociación Sacándole Brillo a Xela (SBX)",
+      "partidos_historial": [
+        "Comité Cívico Sacándole Brillo a Xela (2023)"
+      ],
+      "candidaturas": [
+        {
+          "anio": 2023,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "Comité Cívico SBX",
+          "resultado": "Segundo lugar (14.33 %)"
+        }
+      ],
+      "cargos_publicos": [
+        "Gobernador departamental de Quetzaltenango (abr.-oct. 2024; renunció)"
+      ],
+      "hechos_relevantes": [
+        "Su designación como gobernador fue cuestionada porque no figuraba en la terna presentada al presidente",
+        "En 2024 la municipalidad nombró un abogado para demandarlo por la administración de La Antigua Estación del Ferrocarril, cedida en 2012 a la asociación SBX",
+        "Renunció a la gobernación en oct. 2024 alegando salud y compromisos profesionales; resultado de la demanda municipal no encontrado"
+      ],
+      "fuentes": [
+        "https://prensacomunitaria.org/2024/10/en-medio-de-criticas-a-su-gestion-el-gobernador-de-quetzaltenango-renuncia-al-cargo/",
+        "https://lahora.gt/?p=749357",
+        "https://www.ojoconmipisto.com/municipalidad-de-quetzaltenango-quiere-demandar-al-gobernador-de-su-departamento/",
+        "https://agn.gt/presidente-analizara-renuncia-del-gobernador-de-quetzaltenango"
+      ],
+      "verificacion": {
+        "guatecompras": "Sin verificar",
+        "procesos": "Demanda municipal anunciada en 2024; desenlace no encontrado",
+        "contraloria": "Sin verificar; como exgobernador debe tener finiquito para inscribirse"
+      }
+    },
+    {
+      "id": "benjamin-armando-paniagua-rodriguez",
+      "nombre": "Benjamín Armando Paniagua Rodríguez",
+      "alias": [
+        "Armando Paniagua"
+      ],
+      "estado_2027": "mencionado",
+      "partido_2027": null,
+      "encuesta_dicunoc_2026": 7.3,
+      "perfil": "Exdiputado; exdirector del Fondo Nacional para la Paz (Fonapaz)",
+      "partidos_historial": [
+        "Partido Patriota",
+        "UNE (2023)"
+      ],
+      "candidaturas": [
+        {
+          "anio": 2015,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "Partido Patriota",
+          "resultado": "No electo"
+        },
+        {
+          "anio": 2023,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "UNE",
+          "resultado": "No electo"
+        }
+      ],
+      "cargos_publicos": [
+        "Diputado al Congreso",
+        "Director de Fonapaz"
+      ],
+      "hechos_relevantes": [
+        "Su gestión en Fonapaz (cerrado en 2013 por señalamientos de corrupción) fue cuestionada: compras sobrevaloradas y adjudicaciones a constructoras señaladas por elPeriódico (2012)",
+        "La FECI de Quetzaltenango pidió información al Congreso para una investigación del MP sobre personal de Fonapaz; no se encontró acusación ni condena",
+        "Se unió a la UNE como secretario municipal en feb. 2022"
+      ],
+      "fuentes": [
+        "https://prensacomunitaria.org/2023/06/quetzaltenango-podria-mantener-a-las-mismas-autoridades-en-los-proximos-cuatro-anos/",
+        "https://www.ojoconmipisto.com/armando-paniagua-natan-rodas/",
+        "https://www.guatevision.com/historico/exdiputado-armando-paniagua-investigado",
+        "https://elperiodico.com.gt/lo-mas-importante-de-hoy/2022/02/27/armando-paniagua-se-integra-a-la-une/",
+        "https://nomada.gt/pais/luis-grijalva-el-candidato-que-derribo-a-la-clase-politica-en-xela/"
+      ],
+      "verificacion": {
+        "guatecompras": "Sin verificar",
+        "procesos": "Investigación MP/FECI reportada; sin acusación conocida",
+        "contraloria": "Hallazgos de auditoría en Fonapaz reportados por prensa; finiquito sin verificar"
+      }
+    },
+    {
+      "id": "erick-dario-nufio-vicente",
+      "nombre": "Erick Darío Nufio Vicente",
+      "alias": [],
+      "estado_2027": "mencionado",
+      "partido_2027": null,
+      "encuesta_dicunoc_2026": 7.3,
+      "perfil": null,
+      "partidos_historial": [
+        "Libre (2019)",
+        "Mi Familia (2023)"
+      ],
+      "candidaturas": [
+        {
+          "anio": 2019,
+          "cargo": "Concejal I (hizo campaña como cabeza de planilla tras no inscribirse el candidato a alcalde)",
+          "partido": "Libre",
+          "resultado": "No electo"
+        },
+        {
+          "anio": 2023,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "Mi Familia",
+          "resultado": "No electo"
+        },
+        {
+          "anio": 2024,
+          "cargo": "Candidato a gobernador departamental",
+          "partido": null,
+          "resultado": "No designado"
+        }
+      ],
+      "cargos_publicos": [],
+      "hechos_relevantes": [
+        "La nota de la encuesta lo escribe como «Nuño»"
+      ],
+      "fuentes": [
+        "https://www.prensalibre.com/?p=2955194",
+        "https://laprensadeoccidente.com.gt/quienes-son-los-seis-candidatos-para-gobernador-departamental-de-quetzaltenango-aqui-los-detalles/"
+      ],
+      "verificacion": {
+        "guatecompras": "Sin verificar",
+        "procesos": "No se encontraron señalamientos en medios",
+        "contraloria": "Sin verificar"
+      }
+    },
+    {
+      "id": "jose-raul-izas-chavez",
+      "nombre": "José Raúl Izás Chávez",
+      "alias": [
+        "Raúl Izás"
+      ],
+      "estado_2027": "mencionado",
+      "partido_2027": null,
+      "encuesta_dicunoc_2026": 6.2,
+      "perfil": "Empresario, dramaturgo y actor; bombero voluntario, director de la Quinta Compañía (2019-2020)",
+      "partidos_historial": [
+        "TODOS (2023)"
+      ],
+      "candidaturas": [
+        {
+          "anio": 2023,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "TODOS",
+          "resultado": "No electo"
+        }
+      ],
+      "cargos_publicos": [
+        "Trabajador municipal e integrante del concejo en administraciones anteriores"
+      ],
+      "hechos_relevantes": [
+        "TODOS proclamó a Tijerino para 2027, así que su partido para 2027 es incierto"
+      ],
+      "fuentes": [
+        "https://prensacomunitaria.org/2023/02/los-candidatos-que-regresan-a-la-contienda-por-el-control-de-la-alcaldia-de-quetzaltenango/",
+        "https://www.ojoconmipisto.com/exgobernador-y-exsindico-son-los-primeros-en-solicitar-inscripcion-para-competir-por-la-alcaldia-de-quetzaltenango/"
+      ],
+      "verificacion": {
+        "guatecompras": "Sin verificar",
+        "procesos": "No se encontraron señalamientos en medios",
+        "contraloria": "Sin verificar"
+      }
+    },
+    {
+      "id": "frank-walter-rios-monterroso",
+      "nombre": "Frank Walter Aarón Ríos Monterroso",
+      "alias": [
+        "Franck Ríos"
+      ],
+      "estado_2027": "mencionado",
+      "partido_2027": null,
+      "encuesta_dicunoc_2026": 5.1,
+      "perfil": null,
+      "partidos_historial": [
+        "Nosotros (2023)"
+      ],
+      "candidaturas": [
+        {
+          "anio": 2019,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": null,
+          "resultado": "No electo"
+        },
+        {
+          "anio": 2023,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "Nosotros",
+          "resultado": "No electo"
+        }
+      ],
+      "cargos_publicos": [],
+      "hechos_relevantes": [],
+      "fuentes": [
+        "https://www.prensalibre.com/?p=2955194",
+        "https://laprensadeoccidente.com.gt/26-aspiran-a-la-alcaldia-de-xela/"
+      ],
+      "verificacion": {
+        "guatecompras": "Sin verificar",
+        "procesos": "No se encontraron señalamientos en medios",
+        "contraloria": "Sin verificar"
+      }
+    },
+    {
+      "id": "carlos-enrique-dubois-soto",
+      "nombre": "Carlos Enrique Dubois Soto",
+      "alias": [],
+      "estado_2027": "mencionado",
+      "partido_2027": null,
+      "encuesta_dicunoc_2026": 4.5,
+      "perfil": null,
+      "partidos_historial": [
+        "Viva (2023)"
+      ],
+      "candidaturas": [
+        {
+          "anio": 2023,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "Viva",
+          "resultado": "No electo"
+        }
+      ],
+      "cargos_publicos": [],
+      "hechos_relevantes": [],
+      "fuentes": [
+        "https://stereo100.com.gt/2023/tse-26-candidatos-estan-inscritos-por-el-momento-para-la-alcaldia-de-quetzaltenango/"
+      ],
+      "verificacion": {
+        "guatecompras": "Sin verificar",
+        "procesos": "No se encontraron señalamientos en medios",
+        "contraloria": "Sin verificar"
+      }
+    },
+    {
+      "id": "jorge-roberto-soto-alcahe",
+      "nombre": "Jorge Roberto Soto Alcahé",
+      "alias": [],
+      "estado_2027": "mencionado",
+      "partido_2027": null,
+      "encuesta_dicunoc_2026": 4.5,
+      "perfil": "Exsíndico municipal",
+      "partidos_historial": [
+        "UNE (2019)",
+        "Creo (2023)"
+      ],
+      "candidaturas": [
+        {
+          "anio": 2019,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "UNE",
+          "resultado": "No inscrito por falta de finiquito"
+        },
+        {
+          "anio": 2023,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "Creo",
+          "resultado": "No electo"
+        }
+      ],
+      "cargos_publicos": [
+        "Síndico, Municipalidad de Quetzaltenango"
+      ],
+      "hechos_relevantes": [
+        "La Contraloría denunció que era contratista del Estado cuando asumió como concejal (2016), lo que originó un antejuicio contra el entonces alcalde Luis Grijalva por darle posesión"
+      ],
+      "fuentes": [
+        "https://www.prensalibre.com/?p=2321157",
+        "https://laprensadeoccidente.com.gt/26-aspiran-a-la-alcaldia-de-xela/",
+        "https://www.prensalibre.com/?p=477598"
+      ],
+      "verificacion": {
+        "guatecompras": "Señalado como contratista por la CGC (2016)",
+        "procesos": "Ninguno contra él encontrado",
+        "contraloria": "Sin finiquito en 2019"
+      }
+    },
+    {
+      "id": "baltazar-pez-puac",
+      "nombre": "Baltazar Pez Puac",
+      "alias": [
+        "Baltazar Pez"
+      ],
+      "estado_2027": "mencionado",
+      "partido_2027": null,
+      "encuesta_dicunoc_2026": 2.3,
+      "perfil": "Ingeniero civil; exactivista del Partido Patriota; asesor de la gobernación departamental durante el gobierno de Jimmy Morales",
+      "partidos_historial": [
+        "Partido Patriota",
+        "Cabal (2023)"
+      ],
+      "candidaturas": [
+        {
+          "anio": 2023,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "Cabal",
+          "resultado": "No electo"
+        },
+        {
+          "anio": 2024,
+          "cargo": "Candidato a gobernador departamental",
+          "partido": null,
+          "resultado": "No designado"
+        }
+      ],
+      "cargos_publicos": [
+        "Asesor de la gobernación departamental"
+      ],
+      "hechos_relevantes": [
+        "Fue el candidato de Cabal en 2023; con JF ahora en Cabal, su partido para 2027 es incierto"
+      ],
+      "fuentes": [
+        "https://laprensadeoccidente.com.gt/quienes-son-los-seis-candidatos-para-gobernador-departamental-de-quetzaltenango-aqui-los-detalles/",
+        "https://prensacomunitaria.org/2023/06/quetzaltenango-podria-mantener-a-las-mismas-autoridades-en-los-proximos-cuatro-anos/"
+      ],
+      "verificacion": {
+        "guatecompras": "Sin verificar",
+        "procesos": "No se encontraron señalamientos en medios",
+        "contraloria": "Sin verificar"
+      }
+    },
+    {
+      "id": "osward-patric-gramajo-matsui",
+      "nombre": "Osward Patric Gramajo Matsui",
+      "alias": [
+        "Patric Gramajo",
+        "Patrick Gramajo"
+      ],
+      "estado_2027": "recurrente",
+      "partido_2027": null,
+      "encuesta_dicunoc_2026": null,
+      "perfil": null,
+      "partidos_historial": [
+        "Valor (2019)",
+        "Valor-Unionista (2023)"
+      ],
+      "candidaturas": [
+        {
+          "anio": 2019,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "Valor",
+          "resultado": "Tercer lugar (9.29 %)"
+        },
+        {
+          "anio": 2023,
+          "cargo": "Alcalde de Quetzaltenango",
+          "partido": "Valor-Unionista",
+          "resultado": "Tercer lugar (10.17 %)"
+        }
+      ],
+      "cargos_publicos": [],
+      "hechos_relevantes": [
+        "No aparece en la encuesta Dicunoc de mayo de 2026"
+      ],
+      "fuentes": [
+        "https://en.wikipedia.org/wiki/2019_Quetzaltenango_mayoral_election",
+        "https://lahora.gt/nacionales/jessicaperez/2023/06/26/juan-fernando-lopez-es-reelecto-para-la-alcaldia-de-xela/"
+      ],
+      "verificacion": {
+        "guatecompras": "Sin verificar",
+        "procesos": "No se encontraron señalamientos en medios",
+        "contraloria": "Sin verificar"
+      }
+    }
+  ],
+  "pendientes_por_verificar": [
+    "Guatecompras y Guatemala Visible no responden desde aquí: consultar a mano por nombre o NIT en guatecompras.gt (Proveedores)",
+    "Contraloría: finiquito y declaración de probidad; se acreditan al inscribirse en el TSE (desde ene. 2027)",
+    "Fecha y acta de la proclamación de JF por Cabal; si renunció formalmente a la UNE",
+    "Estado actual del caso por ecocidio contra J. F. López (tras el amparo provisional de la CSJ en jun. 2024)",
+    "Desenlace de la demanda municipal contra A. Herrera Scheel",
+    "Partido 2027 de los aspirantes «mencionados»"
+  ]
+}

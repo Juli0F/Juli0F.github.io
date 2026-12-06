@@ -36,6 +36,19 @@
   });
 })();
 
+// Submenús (<details>): se cierran al hacer clic fuera o con Escape
+(() => {
+  const submenus = [...document.querySelectorAll(".site-menu .submenu details")];
+  if (!submenus.length) return;
+  document.addEventListener("click", (e) => {
+    for (const d of submenus) if (d.open && !d.contains(e.target)) d.open = false;
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    for (const d of submenus) if (d.open) { d.open = false; d.querySelector("summary")?.focus(); }
+  });
+})();
+
 // Botón de tema: dos estados (sistema y su contrario). Se guarda solo si difiere del sistema.
 (() => {
   const boton = document.getElementById("tema-boton");

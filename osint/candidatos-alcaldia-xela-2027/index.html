@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es-GT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>try{document.querySelector('meta[name=color-scheme]').content=localStorage.getItem('color-scheme')??'light dark'}catch(e){}</script>
+  <title>OSINT: candidatos a la alcaldía de Quetzaltenango 2027 | Julio Ixcoy</title>
+  <meta name="description" content="Fichas OSINT de los aspirantes a la alcaldía de Quetzaltenango (Xela) para las elecciones de 2027: trayectoria, partidos, candidaturas, señalamientos públicos y fuentes.">
+  <meta name="author" content="Julio Ixcoy">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://juli0f.github.io/osint/candidatos-alcaldia-xela-2027/">
+  <meta name="theme-color" content="#0b7a4b" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#08130e" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_GT">
+  <meta property="og:site_name" content="Julio Ixcoy">
+  <meta property="og:title" content="OSINT: candidatos a la alcaldía de Xela 2027">
+  <meta property="og:description" content="Quiénes aspiran a la alcaldía de Quetzaltenango, con qué partido, su trayectoria y lo que dicen las fuentes públicas.">
+  <meta property="og:url" content="https://juli0f.github.io/osint/candidatos-alcaldia-xela-2027/">
+  <link rel="icon" href="../../assets/img/icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/estilos.css">
+  <link rel="stylesheet" href="candidatos.css">
+  <script src="../../assets/js/nav.js" defer></script>
+  <script src="candidatos.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="../../">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M8 9 16 16 25 8M16 16 10 25M16 16l9 8" opacity=".55"/></g><circle cx="8" cy="9" r="3.2" fill="var(--tiktok)"/><circle cx="25" cy="8" r="2.6" fill="var(--instagram)"/><circle cx="16" cy="16" r="4.2" fill="var(--accent)"/><circle cx="10" cy="25" r="2.6" fill="var(--instagram)"/><circle cx="25" cy="24" r="3" fill="var(--tiktok)"/></svg>
+        <span>Julio Ixcoy</span>
+      </a>
+      <nav class="site-nav" aria-label="Principal">
+        <button class="menu-button" type="button" popovertarget="site-menu" aria-controls="site-menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Menú</span>
+        </button>
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="../../#perfil">Sobre mí</a></li>
+          <li><a href="../../#que-hago">Qué hago</a></li>
+          <li><a href="../../#proyectos">Proyectos</a></li>
+          <li><a href="../../#contacto">Contacto</a></li>
+          <li class="submenu">
+            <details>
+              <summary>Miscelánea</summary>
+              <ul>
+                <li><a href="./" aria-current="page">OSINT: candidatos a la alcaldía de Xela 2027</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </nav>
+      <button class="tema-boton" type="button" id="tema-boton">
+        <svg class="a-oscuro" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <span class="a-oscuro visualmente-oculto">Cambiar a tema oscuro</span>
+        <svg class="a-claro" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+        <span class="a-claro visualmente-oculto">Cambiar a tema claro</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero hero-corto">
+      <div class="contenedor">
+        <span class="eyebrow">Miscelánea · OSINT · Elecciones 2027</span>
+        <h1>Candidatos a la alcaldía de Quetzaltenango 2027</h1>
+        <p class="lead">Quiénes aspiran a la alcaldía de Xela, con qué partido, qué cargos y candidaturas han tenido y qué dicen de ellos las fuentes públicas. Cada dato lleva su fuente.</p>
+        <dl class="resumen" id="resumen" aria-live="polite"></dl>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-alcance">
+      <div class="contenedor"><div class="prosa">
+        <h2 id="t-alcance">Alcance</h2>
+        <p>Solo se recoge información de interés público sobre el papel político de cada persona: trayectoria, partidos, candidaturas, resultados, cargos públicos y señalamientos documentados en medios o instituciones. No se publican domicilios, documentos de identidad, familiares que no son figuras públicas ni redes personales.</p>
+        <p class="aviso" id="aviso-estado">Hasta la convocatoria del TSE (enero de 2027) no hay candidatos inscritos. «Proclamado» significa que un partido lo proclamó en asamblea; «mencionado», que aparece en la encuesta de Dicunoc de mayo de 2026 sin anuncio para 2027.</p>
+      </div></div>
+    </section>
+
+    <section aria-labelledby="t-aspirantes">
+      <div class="contenedor">
+        <span class="eyebrow">Fichas</span>
+        <h2 id="t-aspirantes">Aspirantes</h2>
+        <div class="filtros" role="group" aria-label="Filtrar por estado">
+          <button type="button" class="filtro" data-estado="todos" aria-pressed="true">Todos</button>
+          <button type="button" class="filtro" data-estado="proclamado" aria-pressed="false">Proclamados</button>
+          <button type="button" class="filtro" data-estado="mencionado" aria-pressed="false">Mencionados</button>
+          <button type="button" class="filtro" data-estado="recurrente" aria-pressed="false">Recurrentes</button>
+        </div>
+        <div class="fichas" id="fichas"><p class="muted">Cargando fichas…</p></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-encuesta">
+      <div class="contenedor">
+        <span class="eyebrow">Referencia</span>
+        <h2 id="t-encuesta">Intención de voto (Dicunoc, mayo de 2026)</h2>
+        <p class="muted" id="nota-encuesta"></p>
+        <ol class="barras" id="barras"></ol>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-tse">
+      <div class="contenedor">
+        <span class="eyebrow">Fuentes oficiales</span>
+        <h2 id="t-tse">Lo que se puede verificar en el TSE</h2>
+        <div class="dos-col">
+          <div class="prosa">
+            <p id="nota-tse"></p>
+            <ul id="enlaces-tse"></ul>
+          </div>
+          <div class="panel">
+            <h3>Secretarios generales en el listado del TSE</h3>
+            <p class="muted" id="corte-tse"></p>
+            <table class="tabla" id="tabla-tse"><thead><tr><th scope="col">Partido</th><th scope="col">Secretario general</th></tr></thead><tbody></tbody></table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-pendientes">
+      <div class="contenedor"><div class="prosa">
+        <h2 id="t-pendientes">Pendiente de verificar</h2>
+        <ul id="pendientes"></ul>
+        <p class="muted">Los datos también están en <a href="datos.json">datos.json</a>.</p>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="contenedor">
+      <span>© 2026 Julio Ixcoy</span>
+      <span id="corte-pie">Actualizado el <time datetime="2026-12-05">5 de diciembre de 2026</time>.</span>
+    </div>
+  </footer>
+</body>
+</html>
